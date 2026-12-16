@@ -1,0 +1,1 @@
+document.querySelectorAll(".chat").forEach(chat=>chat.addEventListener("click",()=>{document.querySelectorAll(".chat").forEach(x=>x.classList.remove("selected"));chat.classList.add("selected")}));
