@@ -7,6 +7,10 @@
     "start": "electron .",
     "dist": "electron-builder --win nsis"
   },
+  "dependencies": {
+    "prebuilt-tdlib": "^0.1008071.0",
+    "tdl": "^8.1.0"
+  },
   "devDependencies": {
     "electron": "^36.0.0",
     "electron-builder": "^26.0.12"
@@ -21,6 +25,9 @@
       "electron/**/*",
       "ui/**/*",
       "package.json"
+    ],
+    "asarUnpack": [
+      "**/*.dll"
     ],
     "win": {
       "target": [
